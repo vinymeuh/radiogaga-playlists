@@ -56,3 +56,6 @@ url = "http://icecast.radiofrance.fr/franceinter-midfi.mp3"
 name = "Europe 1"
 url = "http://europe1.lmn.fm/europe1.mp3"
 
+[[playlist]]
+name = "Santa Nova"
+url = "https://novasanta.ice.infomaniak.ch/novasanta-128.mp3"
